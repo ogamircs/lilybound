@@ -1,0 +1,10 @@
+# Local test output and build scratch files
+__pycache__/
+*.py[cod]
+*.building
+checks/
+.venv/
+node_modules/
+.DS_Store
+.env
+.env.*

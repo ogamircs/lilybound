@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0c273d"><title>Lilybound • A moonlit puzzle</title>
+<link rel="icon" href="data:,">
+<style>
+@font-face{font-family:Lilita;src:url(data:font/woff2;base64,<!--@lilita.woff2-->) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Nunito;src:url(data:font/woff2;base64,<!--@nunito.woff2-->) format('woff2');font-weight:700 900;font-display:swap}
+<!--@style.css-->
+<!--@panel.css-->
+</style>
+</head>
+<body>
+<div id="game">
+  <canvas id="scene" aria-hidden="true"></canvas><div id="motes" aria-hidden="true"></div>
+  <header>
+    <div class="brand" aria-label="Lilybound">Lily<span>bound</span><svg viewBox="0 0 50 34" aria-hidden="true"><path d="M22 30C11 26 3 22 4 8Q20 6 22 30M23 30Q20 3 46 4Q44 26 23 30" stroke="#103f37" stroke-width="5" fill="#68be56" stroke-linejoin="round"/><path d="M4 8Q18 7 21 26Q14 17 4 8M23 27Q23 4 46 4Q31 12 23 27" fill="#d5fb7e"/></svg></div>
+    <nav aria-label="Game menu"><button id="levels" aria-label="Levels"><i data-icon="levels"></i><span>Levels</span></button><button id="sound" aria-label="Mute sound" title="Sound" class="round"><i data-icon="sound"></i></button><button id="help" aria-label="How to play" title="How to play" class="round"><i data-icon="help"></i></button></nav>
+  </header>
+  <main>
+    <section class="heading" aria-label="Current level"><div class="kicker"><b></b><span id="number">LEVEL 01</span><b></b></div>
+      <h1 id="title">First Hop</h1>
+      <div class="count" id="count"><span class="bugIcon"></span><span id="gathered">0</span><em>/</em><span id="total">8</span></div>
+    </section>
+    <div id="field"><div id="board" role="group" tabindex="0" aria-label="Lily pads. Use arrow keys to hop."></div><div id="effects" aria-hidden="true"></div></div>
+    <section class="foot">
+      <p id="tip" aria-live="polite"></p>
+      <div class="actions" id="playActions"><button id="undo" title="Undo (Z)"><i data-icon="undo"></i>Undo</button><button id="reset" title="Restart (R)"><i data-icon="reset"></i>Restart</button><button id="hint" title="Hint (H)"><i data-icon="hint"></i>Hint</button></div>
+      <div class="actions" id="winActions" hidden><button id="replay"><i data-icon="reset"></i>Replay</button><button id="next"><span>Next level</span><i data-icon="next"></i></button></div>
+    </section>
+  </main>
+  <div id="sr" role="status" class="sr"></div>
+  <dialog id="panel" aria-labelledby="panelTitle"></dialog>
+</div>
+<script>
+<!--@engine.js-->
+<!--@sprites.js-->
+<!--@scene.js-->
+<!--@game.js-->
+</script>
+<!-- Fonts • <!--@Lilita-OFL.txt-->
+<!--@Nunito-OFL.txt--> -->
+</body></html>
